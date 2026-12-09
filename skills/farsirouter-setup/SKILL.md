@@ -1,6 +1,6 @@
 ---
 name: farsirouter-setup
-description: Connect an AI coding tool to FarsiRouter (farsirouter.ir), the AI API platform paid in Iranian Toman. Use when the user wants to run Claude Code, Codex CLI, OpenCode, Cursor, Aider, Cline, Roo Code, Kilo Code, Continue or any OpenAI-compatible tool on FarsiRouter, or asks to set a FarsiRouter API key, base URL or model id, or when a tool already pointed at FarsiRouter returns 401, 402, 404 or 429.
+description: Connect an AI coding tool to FarsiRouter (farsirouter.ir), the AI API platform paid in Toman. Use when the user wants to run Claude Code, Codex CLI, OpenCode, Cursor, Aider, Cline, Roo Code, Kilo Code, Continue or any OpenAI-compatible tool on FarsiRouter, or asks to set a FarsiRouter API key, base URL or model id, or when a tool already pointed at FarsiRouter returns 401, 402, 404 or 429.
 ---
 
 # Connect a tool to FarsiRouter
