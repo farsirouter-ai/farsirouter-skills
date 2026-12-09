@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "farsirouter": {
+      "type": "http",
+      "url": "https://farsirouter.ir/mcp",
+      "headers": {
+        "Authorization": "Bearer ${FARSIROUTER_API_KEY:-}"
+      }
+    }
+  }
+}
