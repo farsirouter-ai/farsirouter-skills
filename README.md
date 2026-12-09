@@ -1,6 +1,6 @@
 # FarsiRouter skills
 
-Agent skills and an MCP server connection for [FarsiRouter](https://farsirouter.ir), a platform that gives Persian-speaking users the APIs of hundreds of AI models, many of them below the provider's official price, with payment in Iranian Toman.
+Agent skills and an MCP server connection for [FarsiRouter](https://farsirouter.ir), a platform that gives Persian-speaking users the APIs of hundreds of AI models, many of them below the provider's official price, with payment in Toman.
 
 The skills teach a coding agent how to connect tools to FarsiRouter, write code against its API, and move an existing project onto it. They are plain Markdown and work in any agent that reads the Agent Skills format. In Claude Code the repository installs as one plugin.
 
