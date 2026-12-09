@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "farsirouter",
+  "version": "1.0.1",
+  "description": "Skills and an MCP server for FarsiRouter, the platform that gives Persian-speaking users AI model APIs, many below the official price, paid in Toman. Live model search, prices, cost estimates and docs.",
+  "author": {
+    "name": "FarsiRouter",
+    "email": "team@farsirouter.ir",
+    "url": "https://farsirouter.ir"
+  },
+  "homepage": "https://farsirouter.ir",
+  "repository": "https://github.com/farsirouter-ai/farsirouter-skills",
+  "license": "MIT",
+  "keywords": [
+    "farsirouter",
+    "ai-gateway",
+    "llm",
+    "openai-compatible",
+    "anthropic-compatible",
+    "mcp",
+    "pricing",
+    "persian",
+    "toman"
+  ]
+}
