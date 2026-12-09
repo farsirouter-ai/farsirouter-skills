@@ -1,0 +1,10 @@
+{
+  "name": "farsirouter",
+  "version": "1.0.1",
+  "description": "Skills and an MCP server for FarsiRouter, the platform that gives Persian-speaking users AI model APIs, many below the official price, paid in Toman. Live model search, prices, cost estimates and docs.",
+  "mcpServers": {
+    "farsirouter": {
+      "httpUrl": "https://farsirouter.ir/mcp"
+    }
+  }
+}

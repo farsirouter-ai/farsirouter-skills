@@ -37,9 +37,23 @@ The plugin's MCP configuration sends the header `Authorization: Bearer ${FARSIRO
 
 No tool on the server sends a chat or image request, so the plugin cannot spend wallet credit on its own.
 
+## Install in Gemini CLI
+
+```bash
+gemini extensions install https://github.com/farsirouter-ai/farsirouter-skills
+```
+
+The extension connects the MCP server and brings the three skills.
+
 ## Install in other agents
 
-Copy the folders under [`skills/`](skills) into the directory your agent reads skills from (for example `~/.claude/skills/` or a project's `.claude/skills/`). Each skill is self-contained.
+With the [skills](https://github.com/vercel-labs/skills) installer:
+
+```bash
+npx skills add farsirouter-ai/farsirouter-skills
+```
+
+Or by hand: copy the folders under [`skills/`](skills) into the directory your agent reads skills from (for example `~/.claude/skills/` or a project's `.claude/skills/`). Each skill is self-contained.
 
 ## What you need
 
