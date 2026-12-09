@@ -1,7 +1,7 @@
 {
   "name": "farsirouter",
   "displayName": "FarsiRouter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Skills and an MCP server for FarsiRouter, the platform that gives Persian-speaking users AI model APIs, many below the official price, paid in Toman.",
   "author": {
     "name": "FarsiRouter",
