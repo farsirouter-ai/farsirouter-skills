@@ -5,7 +5,7 @@ description: Connect an AI coding tool to FarsiRouter (farsirouter.ir), the AI A
 
 # Connect a tool to FarsiRouter
 
-FarsiRouter gives one API key access to hundreds of AI models through two compatible APIs. A tool that lets you change its base URL works with it.
+[FarsiRouter](https://farsirouter.ir) gives one API key access to hundreds of AI models through two compatible APIs. A tool that lets you change its base URL works with it.
 
 | What | Value |
 | --- | --- |
