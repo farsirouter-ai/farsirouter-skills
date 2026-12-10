@@ -5,7 +5,7 @@ description: Write and debug code that calls the FarsiRouter API (farsirouter.ir
 
 # Build with the FarsiRouter API
 
-FarsiRouter serves hundreds of models from OpenAI, Anthropic, Google, DeepSeek and other providers behind one key. Code written for the OpenAI or Anthropic SDK works after changing the base URL, the key and the model id.
+[FarsiRouter](https://farsirouter.ir) serves hundreds of models from OpenAI, Anthropic, Google, DeepSeek and other providers behind one key. Code written for the OpenAI or Anthropic SDK works after changing the base URL, the key and the model id.
 
 ## Addresses and authentication
 
